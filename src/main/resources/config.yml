@@ -1,0 +1,1 @@
+ping-message: "<green>Pong</green> <click:run_command:/ping><hover:show_text:'Click to ping again'>click</hover></click>"

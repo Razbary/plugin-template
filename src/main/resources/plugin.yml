@@ -1,0 +1,11 @@
+name: ${pluginName}
+version: '${pluginVersion}'
+main: ${pluginMain}
+api-version: '${pluginApi}'
+author: ${pluginAuthor}
+description: "${pluginDescription}"
+
+permissions:
+  ${pluginPermission}.reload:
+    description: Reloads the config.
+    default: op
