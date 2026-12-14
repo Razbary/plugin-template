@@ -176,3 +176,7 @@ Color and click text use MiniMessage. The default `ping-message` is a working ex
 - [plugin.yml](https://docs.papermc.io/paper/dev/plugin-yml/) documents the manifest fields this template fills in.
 - [Basic commands](https://docs.papermc.io/paper/dev/command-api/misc/basic-command/) documents `registerCommand` and `BasicCommand`.
 - [MiniMessage format](https://docs.advntr.dev/minimessage/format.html) is the syntax used in `config.yml`.
+
+## Use
+
+This project has no license and you are welcome to do whatever you want with it. #opensourcetheworld :)
